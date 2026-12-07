@@ -1,6 +1,6 @@
 # Telco Customer Churn Prediction — Supervised Learning (SVM vs. Random Forest)
 
-Proyek Akhir Mata Kuliah **Fundamental Data Science** — Universitas Islam Indonesia.
+Tugas Proyek Mata Kuliah **Fundamental Sains Data** — Universitas Islam Indonesia.
 
 ---
 
